@@ -11,7 +11,7 @@ right = min(r1, r2)
 
 if left < right:
     print("Отрезки пересекаются")
-    print(f"Длина отрезка пересечения: {right - left:.3f}".rstrip("0").rstrip("."))
+    print(f"Длина отрезка пересечения: {right - left:.2f}".rstrip("0").rstrip("."))
 elif left == right:
     print("Отрезки пересекаются в одной точке")
     print("Длина отрезка пересечения: 0")
